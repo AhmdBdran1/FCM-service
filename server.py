@@ -9,7 +9,7 @@ firebase_admin.initialize_app(cred)
 
 # Allowed users
 ALLOWED_USERS = {
-    "n2TO75QwlOaMLm89khfnxF9r2jf2",
+    "cwlnOG7qcnSfLdvdSNytI70ylM23",
     "R1tEtrz19Kdbt4SCqxkdFgrDhsM2",
     "Tx7heo2wh4WkWbkVH02CubYkKf43"
 }
